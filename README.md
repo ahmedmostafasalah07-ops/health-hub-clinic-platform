@@ -12,9 +12,7 @@
 <p align="center">
   <a href="https://health-hub-gold-eight.vercel.app"><strong>🌐 Open Live Demo</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/ahmed-mostafa-226053453"><strong>💼 LinkedIn</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://www.fiverr.com/farhan25ahmed"><strong>🛒 Order Custom Clinic Setup (Fiverr)</strong></a>
+  <a href="https://www.linkedin.com/in/ahmed-mostafa-226053453"><strong>💼 Contact on LinkedIn</strong></a>
 </p>
 
 <p align="center">
@@ -94,7 +92,6 @@ Health Hub can be deployed with **your clinic's logo, brand colors, doctors, bra
 
 - 🌐 **Try Live Demo:** https://health-hub-gold-eight.vercel.app
 - 💼 **Message on LinkedIn:** https://www.linkedin.com/in/ahmed-mostafa-226053453
-- 🛒 **Order on Fiverr:** https://www.fiverr.com/farhan25ahmed
 
 ---
 
