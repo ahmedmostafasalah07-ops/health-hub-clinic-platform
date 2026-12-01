@@ -28,7 +28,7 @@
 
 ## 🎬 25-Second Product Demo Video
 
-C:\Users\Ahmed Farhan\.gemini\antigravity\scratch\recovered_conversation\demo
+PASTE_YOUR_GITHUB_VIDEO_URL_HERE
 
 ---
 
