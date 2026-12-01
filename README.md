@@ -28,7 +28,7 @@
 
 ## 🎬 25-Second Product Demo Video
 
-PASTE_YOUR_GITHUB_VIDEO_URL_HERE
+https://github.com/user-attachments/assets/cc11de45-9f00-415d-828b-5794f6bc87b3
 
 ---
 
