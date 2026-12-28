@@ -10,8 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://health-hub-gold-eight.vercel.app"><strong>🌐 Open Live Demo</strong></a>
-  &nbsp;&middot;&nbsp;
   <a href="https://health-hub-gold-eight.vercel.app/vondera"><strong>🛒 Vondera Merchant App</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://health-hub-gold-eight.vercel.app/privacy"><strong>🔒 Privacy Policy (EN/AR)</strong></a>
@@ -102,7 +100,6 @@ https://github.com/user-attachments/assets/9a34e90a-7f52-4404-b551-6d10d61d22e3
 
 Health Hub can be deployed with **your clinic's logo, brand colors, doctors, branches, payment accounts, and a 100% private isolated database** (including optional **custom `.com` domain**, **Windows `.exe`**, and **Android `.apk`** apps).
 
-- 🌐 **Try Live Demo:** https://health-hub-gold-eight.vercel.app
 - 🛒 **Vondera Merchant App:** https://health-hub-gold-eight.vercel.app/vondera
 - 🔒 **Privacy Policy (EN/AR):** https://health-hub-gold-eight.vercel.app/privacy
 - 💼 **Message on LinkedIn:** https://www.linkedin.com/in/ahmed-mostafa-226053453
