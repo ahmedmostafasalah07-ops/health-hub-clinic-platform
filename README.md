@@ -10,6 +10,8 @@
 </p>
 
 <p align="center">
+  <a href="https://health-hub-gold-eight.vercel.app/privacy"><strong>🔒 Privacy Policy (EN/AR)</strong></a>
+  &nbsp;&middot;&nbsp;
   <a href="https://www.linkedin.com/in/ahmed-mostafa-226053453"><strong>💼 Contact on LinkedIn</strong></a>
 </p>
 
@@ -90,6 +92,7 @@
 
 Health Hub can be deployed with **your clinic's logo, brand colors, doctors, branches, payment accounts, and a 100% private isolated database** (including optional **custom `.com` domain**, **Windows `.exe`**, and **Android `.apk`** apps).
 
+- 🔒 **Privacy Policy (EN/AR):** https://health-hub-gold-eight.vercel.app/privacy
 - 💼 **Message on LinkedIn:** https://www.linkedin.com/in/ahmed-mostafa-226053453
 
 ---
